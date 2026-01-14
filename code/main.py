@@ -10,6 +10,8 @@ from minimal_version.helper_functions import check_completion, get_text, parse_j
     delete_results
 from minimal_version.models import BART, Pegasus, T5, TinyLlama, RemoteModel, GPTModel
 
+TEXT_DATASET_PATH = ""
+
 # overall parameters:
 # chunk size: each model's context window or limited to 1024
 # Mistral with or without prompt formatting?
@@ -37,9 +39,9 @@ from minimal_version.models import BART, Pegasus, T5, TinyLlama, RemoteModel, GP
 # csv table with file urls, metadata and labels
 file = "dataset/victim_metadata3.csv"
 # path to the dataset as text files
-text_dataset_path = ""
+text_dataset_path = TEXT_DATASET_PATH
 # path to save result files
-result_path = ""
+result_path = "../results"
 
 experiments = ["sum_main", "sum_input", "sum_output", "ner_main", "ner_llm", "ner_input", "ner_sum", "ner_pipeline",
                "class_main", "class_input",
